@@ -321,7 +321,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
   <div class="pk-tile"><div class="ico">✏️</div><div class="ttl">Sketching</div><div class="txt">Sketching lets my imagination flow onto paper.</div></div>
 </div>
 
-**Fun fact:** I tend to move quickly—both in how I walk and how I live. I enjoy staying curious, active, and open to new adventures. 🏃‍♀️
+**Fun fact:** I tend to move quickly, both in how I walk and how I live. I enjoy staying curious, active, and open to new adventures. 🏃‍♀️
 
 <!-- ## Additional Experiences and Certifications:
  -->
