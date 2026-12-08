@@ -112,15 +112,6 @@ When an LLM explains its answer, do people follow it, even when it is wrong? We 
 - **2023** · CSCW Emerging Scholars Award
 - **2023** · Nominee, UD Graduate Student Excellence in Teaching Award
 
----
-
-## 🍎 Teaching & Mentoring
-
-- **Instructor of Record**, *CISC355: Computers, Ethics and Society*, University of Delaware (Winter 2024, Summer 2024, Summer 2025) · student ratings up to 4.90/5
-- **Graduate Teaching Assistant** for ten courses, including Human–Computer Interaction, Machine Learning, Database Systems, and Data Structures
-- **Mentored 21 student researchers**, including a 2026 Barry Goldwater Scholar, five UD Summer Scholars, and a CHI 2026 co-author
-
----
 
 ### 🎓 Dissertation Committee
 
