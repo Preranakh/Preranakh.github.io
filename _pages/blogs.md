@@ -38,7 +38,7 @@ author_profile: true
   <div class="bl-meta">April 2026 · 8 min read</div>
 </a>
 
-<a class="bl-item" href="https://medium.com/@preranak1">
+<a class="bl-item" href="[https://medium.com/@preranak1](https://medium.com/@preranak1/dont-keep-thanking-me-all-the-time-it-s-all-you-f10d1d0b1350)">
   <div class="bl-title">Don’t Keep Thanking Me All the Time….. It’s All You</div>
   <div class="bl-meta">April 2026 · 4 min read</div>
 </a>
