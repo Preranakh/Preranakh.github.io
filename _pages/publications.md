@@ -188,20 +188,3 @@ Please find my full list of publications on **[Google Scholar](https://scholar.g
   <div class="item"><span class="pub-tag">arXiv 2025</span> <strong>Culling Misinformation from Gen AI: Toward Ethical Curation and Refinement.</strong><br><strong>Khatiwada, P.</strong>, Donaher, G., Navarro, J., &amp; Bhatta, L. · <a href="https://arxiv.org/abs/2507.14242">arXiv</a></div>
   <div class="item"><span class="pub-tag">arXiv 2024</span> <strong>Evaluating Serverless Machine Learning Performance on Google Cloud Run.</strong><br><strong>Khatiwada, P.</strong>, &amp; Dhakal, P. · <a href="https://arxiv.org/abs/2406.16250">arXiv</a></div>
 </div>
-
-## 📚 Manuscripts Under Review
-
-<div class="pub-list">
-  <div class="item"><span class="pub-tag">CHI 2027</span> <strong>Engineering Advocacy: An LLM-Assisted Method for Isolating Scientist Portrayal and Certainty Effects.</strong><br><strong>Khatiwada, P.</strong>, et al.</div>
-  <div class="item"><span class="pub-tag">CHI 2027</span> <strong>Softening Without Sanitizing: Designing AI News Rewrites That Reduce Distress.</strong><br><strong>Khatiwada, P.</strong>, et al.</div>
-  <div class="item"><span class="pub-tag">CSCW 2027</span> <strong>Co-Designing Culturally Competent News Literacy Tools through a Participatory Design Module.</strong><br><strong>Khatiwada, P.</strong>, et al.</div>
-  <div class="item"><span class="pub-tag">CHI 2027</span> <strong>"A Good Story Is a Good Story": Audience Perceptions of Generative AI Authorship in Film Writing.</strong><br>[Authors], <strong>Khatiwada, P.</strong>, et al.</div>
-  <div class="item"><span class="pub-tag">Revise &amp; Resubmit · Cogent Education</span> <strong>Behavioral Pathways Behind Students' Willingness to Pay for GenAI in Higher Education.</strong><br>Baral, S., Adhikari, S., Buck, E., &amp; <strong>Khatiwada, P.</strong></div>
-</div>
-
-## ✍️ Manuscripts In Preparation
-
-<div class="pub-list">
-  <div class="item"><span class="pub-tag">In Preparation</span> <strong>The Security of Work: Public Perceptions of Generative AI in Creative Writing and its Implications for Labor.</strong><br>Parekh, S., <strong>Khatiwada, P.</strong>, Bagozzi, B. E., &amp; Mauriello, M. L.</div>
-  <div class="item"><span class="pub-tag">In Preparation</span> <strong>Towards Improving OCR for People with Visual Impairments by Providing Real-Time Feedback on Photo Quality.</strong><br>Olson, L., <strong>Khatiwada, P.</strong>, Munirathinam, I. K., Arora, B., &amp; McCoy, K.</div>
-</div>
