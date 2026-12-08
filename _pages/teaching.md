@@ -64,7 +64,7 @@ author_profile: true
   <div class="t-stat"><div class="num">21</div><div class="lbl">Student researchers mentored</div></div>
 </div>
 
-## 👩‍🏫 Primary Instructor
+## Primary Instructor
 
 <div class="t-card">
 <h3>CISC355: Computers, Ethics and Society</h3>
@@ -86,7 +86,7 @@ author_profile: true
 <p style="margin-bottom:0;"><em>“It came as a shock that this was her first time teaching… her enthusiasm motivated me to be enthusiastic too.”</em> — Student evaluation</p>
 </div>
 
-## 🧑‍💻 Teaching Assistant
+## Teaching Assistant
 
 <div class="t-card">
 <h3>Responsibilities for all TA positions</h3>
