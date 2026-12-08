@@ -62,8 +62,8 @@ I publish at **CHI, CSCW, IJHCI, ICWSM, ACL, NAACL, and HICSS**. I hold an M.S. 
 
 <div class="pk-stats">
   <div class="pk-stat"><div class="num">16</div><div class="lbl">Publications</div></div>
-  <div class="pk-stat"><div class="num">10</div><div class="lbl">IRB-approved studies</div></div>
-  <div class="pk-stat"><div class="num">~2,300</div><div class="lbl">Study participants</div></div>
+  <!-- <div class="pk-stat"><div class="num">10</div><div class="lbl">IRB-approved studies</div></div>
+  <div class="pk-stat"><div class="num">~2,300</div><div class="lbl">Study participants</div></div> -->
   <div class="pk-stat"><div class="num">21</div><div class="lbl">Students mentored</div></div>
   <div class="pk-stat"><div class="num">60+</div><div class="lbl">Peer reviews</div></div>
 </div>
