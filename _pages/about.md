@@ -175,7 +175,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
   <div class="pk-tile"><div class="ico"></div><div class="ttl">ACM SIGCHI Excellent Reviewer</div><div class="txt">2025</div></div>
   <div class="pk-tile"><div class="ico"></div><div class="ttl">RIT Future Faculty Fellow</div><div class="txt">Rochester Institute of Technology · 2025</div></div>
   <div class="pk-tile"><div class="ico"></div><div class="ttl">3C Fellow</div><div class="txt">Cultural Competence in Computing, Duke University · 2024–2026</div></div>
-  <div class="pk-tile"><div class="ico">💡</div><div class="ttl">CSCW Emerging Scholars Award</div><div class="txt">2023</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">CSCW Emerging Scholars Award</div><div class="txt">2023</div></div>
   <div class="pk-tile"><div class="ico"></div><div class="ttl">Excellence in Teaching Award Nominee</div><div class="txt">UD Graduate Student Excellence in Teaching · 2023</div></div>
 </div>
 
