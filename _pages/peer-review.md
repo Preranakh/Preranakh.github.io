@@ -31,7 +31,7 @@ I serve as a reviewer and Associate Chair for ACM conferences in human-computer 
   <div class="pr-stat"><div class="num">★</div><div class="lbl">ACM SIGCHI Excellent Reviewer 2025</div></div>
 </div>
 
-## 🏅 Recognition
+## Recognition
 
 <div class="pr-card">
 <h3>Special Recognition for Outstanding Reviews</h3>
@@ -44,7 +44,7 @@ I serve as a reviewer and Associate Chair for ACM conferences in human-computer 
 <div class="pr-sub">2025</div>
 </div>
 
-## 🪑 Committee & Leadership Roles
+## Committee & Leadership Roles
 
 <table class="pr-table">
 <tr><th>Role</th><th>Venue</th><th>Years</th></tr>
@@ -54,7 +54,7 @@ I serve as a reviewer and Associate Chair for ACM conferences in human-computer 
 <tr><td>Committee Member</td><td>ACM SIGCHI Communications Committee</td><td>2026 – present</td></tr>
 </table>
 
-## 📝 Reviewing by Venue
+## Reviewing by Venue
 
 <table class="pr-table">
 <tr><th>Venue</th><th>Track</th><th>Year(s)</th><th>Reviews</th></tr>
@@ -74,7 +74,7 @@ I serve as a reviewer and Associate Chair for ACM conferences in human-computer 
 <tr><td colspan="3"><strong>Total</strong></td><td><strong>62</strong></td></tr>
 </table>
 
-## 📅 Reviewing by Year
+## Reviewing by Year
 
 <div class="pr-card">
 <span class="pr-badge">2027</span> CHI Papers (2)<br>
@@ -84,7 +84,7 @@ I serve as a reviewer and Associate Chair for ACM conferences in human-computer 
 <span class="pr-badge">2023</span> CSCW Posters (5)
 </div>
 
-## 🔎 Topics Reviewed
+## Topics Reviewed
 
 <div class="pr-card">
 <span class="pr-badge light">Human-AI interaction</span>
