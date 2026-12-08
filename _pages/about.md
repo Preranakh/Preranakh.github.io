@@ -56,7 +56,7 @@ I leverage Machine Learning (ML), Natural Language Processing (NLP), and mixed-m
 I publish at **CHI, CSCW, IJHCI, ICWSM, ACL, NAACL, and HICSS**. I hold an M.S. in Computer Science from the University of Delaware and a B.E. in Computer Engineering from Kathmandu University, Nepal.
 
 <div class="pk-banner">
-🎯 <strong>On the job market (2026–2027)!</strong> I am seeking full-time roles beginning Fall 2027, including tenure-track faculty, postdoctoral, and research scientist positions, to continue research at the intersection of human-centered computing, human-centered AI, and responsible AI. CV available upon request.
+<strong>On the job market (2026–2027)!</strong> I am seeking full-time roles beginning Fall 2027, including tenure-track faculty, postdoctoral, and research scientist positions, to continue research at the intersection of human-centered computing, human-centered AI, and responsible AI. CV available upon request.
 <!-- Here is my <a href="/files/Khatiwada_Prerana_CV.pdf">CV</a>. -->
 </div>
 
@@ -72,7 +72,7 @@ I publish at **CHI, CSCW, IJHCI, ICWSM, ACL, NAACL, and HICSS**. I hold an M.S. 
 My work leverages my expertise in Machine Learning (ML), Natural Language Processing (NLP), and Data Analytics to bridge the gap between users’ needs and technological solutions. I use mixed-methods research approaches to investigate technology-mediated behavior change, online misinformation, and community-driven content evaluation systems. My academic and professional interests span online news article evaluation, personal informatics tools, privacy-focused interventions, interaction design, and Just-in-Time Adaptive Interventions (JITAIs). I am particularly passionate about designing crowdsourcing tools and intervention strategies that combat online misinformation and promote critical media consumption.
 -->
 
-## 🔬 Research Threads
+## Research Threads
 
 <div class="pk-grid">
   <div class="pk-tile"><div class="ico">🤝</div><div class="ttl">Trust and AI-mediated information</div><div class="txt">Controlled experiments on how AI framing, disclosure, and explanations shape what people believe, share, and keep reading.</div></div>
@@ -84,7 +84,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 
 ---
 
-## 📰 News
+## News
 
 <div class="pk-card pk-news">
 <ul>
@@ -97,17 +97,17 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 <details>
 <summary style="cursor:pointer; color:#143c78;"><strong>More news ▸</strong></summary>
 <ul>
-<li><strong>2026</strong> · 📚 <em>When AI Rewrites the News</em> published at <strong>CHI 2026</strong>, and our personal informatics usability study published in <strong>IJHCI</strong></li>
-<li><strong>2026</strong> · 🌟 So proud of my mentee for receiving the <strong>Barry Goldwater Scholarship</strong>!</li>
-<li><strong>2025</strong> · 🎓 Selected as a <strong>Rochester Institute of Technology Future Faculty Fellow</strong> and as UD's nominee for the <strong>Google Ph.D. Fellowship</strong></li>
-<li><strong>2025</strong> · 📚 Two first-author papers published at <strong>CSCW 2025</strong></li>
+<li><strong>2026</strong> · <em>When AI Rewrites the News</em> published at <strong>CHI 2026</strong>, and our personal informatics usability study published in <strong>IJHCI</strong></li>
+<li><strong>2026</strong> · So proud of my mentee for receiving the <strong>Barry Goldwater Scholarship</strong>!</li>
+<li><strong>2025</strong> · Selected as a <strong>Rochester Institute of Technology Future Faculty Fellow</strong> and as UD's nominee for the <strong>Google Ph.D. Fellowship</strong></li>
+<li><strong>2025</strong> · Two first-author papers published at <strong>CSCW 2025</strong></li>
 </ul>
 </details>
 </div>
 
 ---
 
-## 📄 Selected Publications
+## Selected Publications
 
 <div class="pk-pub">
 <span class="venue">ACM CHI 2026</span><br>
@@ -165,7 +165,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 
 ---
 
-## 🏆 Awards & Honors
+## Awards & Honors
 
 <div class="pk-grid">
   <div class="pk-tile"><div class="ico"></div><div class="ttl">Doctoral Fellowship for Excellence</div><div class="txt">University of Delaware · 2026–27</div></div>
