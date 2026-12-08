@@ -88,11 +88,11 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 
 <div class="pk-card pk-news">
 <ul>
-<li><strong>Jan 2027</strong> · 🌺 Presenting our paper on a hybrid LLM-classifier pipeline for coordinated manipulative media campaigns at <strong>HICSS-60</strong> in Hawaii</li>
-<li><strong>Dec 2026</strong> · 💼 On the academic job market! Happy to connect.</li>
-<li><strong>2026</strong> · 🎉 Awarded the <strong>Doctoral Fellowship for Excellence</strong> at the University of Delaware (2026–27)</li>
-<li><strong>2026</strong> · 🏅 Received the <strong>Open Data Impact Award</strong> from the University of Delaware Library, Museums and Press</li>
-<li><strong>2026</strong> · ✈️ Attended my third <strong>CSCW</strong> in Salt Lake City. I love this community!</li>
+<li><strong>Jan 2027</strong> · Presenting our paper on a hybrid LLM-classifier pipeline for coordinated manipulative media campaigns at <strong>HICSS-60</strong> in Hawaii</li>
+<li><strong>Dec 2026</strong> · On the academic job market! Happy to connect.</li>
+<li><strong>2026</strong> · Awarded the <strong>Doctoral Fellowship for Excellence</strong> at the University of Delaware (2026–27)</li>
+<li><strong>2026</strong> · Received the <strong>Open Data Impact Award</strong> from the University of Delaware Library, Museums and Press</li>
+<li><strong>2026</strong> · Attended my third <strong>CSCW</strong> in Salt Lake City. I love this community!</li>
 </ul>
 <details>
 <summary style="cursor:pointer; color:#143c78;"><strong>More news ▸</strong></summary>
@@ -168,39 +168,39 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 ## 🏆 Awards & Honors
 
 <div class="pk-grid">
-  <div class="pk-tile"><div class="ico">🎓</div><div class="ttl">Doctoral Fellowship for Excellence</div><div class="txt">University of Delaware · 2026–27</div></div>
-  <div class="pk-tile"><div class="ico">📊</div><div class="ttl">Open Data Impact Award</div><div class="txt">UD Library, Museums and Press · 2026</div></div>
-  <div class="pk-tile"><div class="ico">🔬</div><div class="ttl">Sigma Xi</div><div class="txt">The Scientific Research Honor Society · 2026</div></div>
-  <div class="pk-tile"><div class="ico">🌟</div><div class="ttl">Google Ph.D. Fellowship Nominee</div><div class="txt">University of Delaware nominee, one of four · 2025</div></div>
-  <div class="pk-tile"><div class="ico">✍️</div><div class="ttl">ACM SIGCHI Excellent Reviewer</div><div class="txt">2025</div></div>
-  <div class="pk-tile"><div class="ico">🏫</div><div class="ttl">RIT Future Faculty Fellow</div><div class="txt">Rochester Institute of Technology · 2025</div></div>
-  <div class="pk-tile"><div class="ico">🌍</div><div class="ttl">3C Fellow</div><div class="txt">Cultural Competence in Computing, Duke University · 2024–2026</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">Doctoral Fellowship for Excellence</div><div class="txt">University of Delaware · 2026–27</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">Open Data Impact Award</div><div class="txt">UD Library, Museums and Press · 2026</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">Sigma Xi</div><div class="txt">The Scientific Research Honor Society · 2026</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">Google Ph.D. Fellowship Nominee</div><div class="txt">University of Delaware nominee, one of four · 2025</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">ACM SIGCHI Excellent Reviewer</div><div class="txt">2025</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">RIT Future Faculty Fellow</div><div class="txt">Rochester Institute of Technology · 2025</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">3C Fellow</div><div class="txt">Cultural Competence in Computing, Duke University · 2024–2026</div></div>
   <div class="pk-tile"><div class="ico">💡</div><div class="ttl">CSCW Emerging Scholars Award</div><div class="txt">2023</div></div>
-  <div class="pk-tile"><div class="ico">🍎</div><div class="ttl">Excellence in Teaching Award Nominee</div><div class="txt">UD Graduate Student Excellence in Teaching · 2023</div></div>
+  <div class="pk-tile"><div class="ico"></div><div class="ttl">Excellence in Teaching Award Nominee</div><div class="txt">UD Graduate Student Excellence in Teaching · 2023</div></div>
 </div>
 
 ---
 
-## 🍎 Teaching & Mentoring
+## Teaching & Mentoring
 
 <div class="pk-card">
-👩‍🏫 <strong>Instructor of Record</strong>, <em>CISC355: Computers, Ethics and Society</em>, University of Delaware<br>
+<strong>Instructor of Record</strong>, <em>CISC355: Computers, Ethics and Society</em>, University of Delaware<br>
 <span class="pk-badge">Winter Session 2024</span><span class="pk-badge">Winter Session 2025</span><span class="pk-badge">Summer Session 2025</span><span class="pk-badge">⭐ Ratings up to 4.90/5</span>
 </div>
 
 <div class="pk-card">
-🧑‍💻 <strong>Graduate Teaching Assistant</strong>: Database Systems, Advanced Web Technologies, Machine Learning, Operating Systems, Human-Computer Interaction, Data Structures, and Principles of Computing
+<strong>Graduate Teaching Assistant</strong>: Database Systems, Advanced Web Technologies, Machine Learning, Operating Systems, Human-Computer Interaction, Data Structures, and Principles of Computing
 </div>
 
 <div class="pk-card">
-🌱 <strong>Mentored 21 student researchers</strong>, including a 2026 Barry Goldwater Scholar, five UD Summer Scholars, and a CHI 2026 co-author
+<strong>Mentored 21 student researchers</strong>, including a 2026 Barry Goldwater Scholar, five UD Summer Scholars, and a CHI 2026 co-author
 </div>
 
 👉 More on my [Teaching](/teaching/) page.
 
 ---
 
-## 🎓 Dissertation Committee
+## Dissertation Committee
 
 <div class="pk-grid">
   <div class="pk-tile"><div class="ttl">Dr. Matthew Louis Mauriello (Chair)</div><div class="txt">Department of Computer and Information Sciences<br><em>Expertise:</em> Human–Computer Interaction (HCI), Misinformation, Human-Centered AI</div></div>
@@ -213,7 +213,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 
 ---
 
-## 🏫 Education
+## Education
 
 <div class="pk-grid">
   <div class="pk-tile"><div class="ico">🎓</div><div class="ttl">PhD, Computer and Information Sciences</div><div class="txt">University of Delaware, Newark, Delaware<br>2021–2027 (Expected May 2027)</div></div>
@@ -231,7 +231,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 
 ---
 
-## 💼 Research & Industry Experience
+## Research & Industry Experience
 
 <p style="font-size:0.9em; color:#555;">Click each role to expand ▸</p>
 
@@ -305,7 +305,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 
 ---
 
-## 🌱 Background
+## Background
 
 <div class="pk-card">
 <p>I was born in a small town in the Terai region of Nepal, and looking back, I feel incredibly grateful for the journey that has brought me to where I am today. My parents have been my greatest inspiration, shaping me into the person I am with their unwavering support and love.</p>
