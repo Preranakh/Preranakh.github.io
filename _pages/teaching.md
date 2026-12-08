@@ -91,13 +91,13 @@ author_profile: true
 <div class="t-card">
 <h3>Responsibilities for all TA positions</h3>
 <ul>
-<li>🕒 Held office hours.</li>
-<li>📝 Graded assignments and projects.</li>
-<li>🤝 Collaborated with the instructor to develop lesson plans, instructional materials, and activities.</li>
-<li>💬 Offered one-on-one assistance to students who required extra help or clarification.</li>
-<li>🎤 Delivered lectures in the professor's absence.</li>
-<li>📊 Assessed student progress through assignments, quizzes, and exams.</li>
-<li>📚 Developed course materials such as syllabi, handouts, and assignments.</li>
+<li>Held office hours.</li>
+<li>Graded assignments and projects.</li>
+<li>Collaborated with the instructor to develop lesson plans, instructional materials, and activities.</li>
+<li>Offered one-on-one assistance to students who required extra help or clarification.</li>
+<li>Delivered lectures in the professor's absence.</li>
+<li>Assessed student progress through assignments, quizzes, and exams.</li>
+<li>Developed course materials such as syllabi, handouts, and assignments.</li>
 </ul>
 </div>
 
