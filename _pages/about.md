@@ -33,7 +33,8 @@ My work spans three connected threads:
 I publish at **CHI, CSCW, IJHCI, ICWSM, ACL, NAACL, and HICSS**. I hold an M.S. in Computer Science from the University of Delaware and a B.E. in Computer Engineering from Kathmandu University, Nepal.
 
 <div style="background:#eef4fb; border-left:4px solid #143c78; padding:12px 16px; margin:18px 0; border-radius:4px;">
-<strong>On the job market (2026–2027)!</strong> I am seeking full-time roles beginning Fall 2027, including tenure-track faculty, postdoctoral, and research scientist positions, to continue research at the intersection of human-centered computing, human-centered AI, and responsible AI. Here is my <a href="/files/Khatiwada_Prerana_CV.pdf">CV</a>.
+<strong>On the job market (2026–2027)!</strong> I am seeking full-time roles beginning Fall 2027, including tenure-track faculty, postdoctoral, and research scientist positions, to continue research at the intersection of human-centered computing, human-centered AI, and responsible AI. CV available upon request.
+  <!-- Here is my <a href="/files/Khatiwada_Prerana_CV.pdf">CV</a>. -->
 </div>
 
 <!--
