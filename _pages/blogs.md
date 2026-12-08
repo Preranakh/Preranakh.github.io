@@ -28,6 +28,8 @@ author_profile: true
 
 <div class="bl-sec">Personal Essays</div>
 
+<div class="bl-item"><a class="bl-title" href="https://medium.com/@preranak1/standing-alone-with-a-plate-of-snacks-what-i-have-learned-about-conferences-connections-and-257bf6d1e655" target="_blank" rel="noopener">Standing Alone With a Plate of Snacks: What I Have Learned About Conferences, Connections, and Awkwardness</a> <span class="bl-tag">New</span><div class="bl-meta">December 2026 · 8 min read</div></div>
+
 <div class="bl-item"><a class="bl-title" href="https://medium.com/@preranak1/from-nepal-to-hci-how-i-found-my-way-into-research-5fad824d4930" target="_blank" rel="noopener">From Nepal to HCI: How I Found My Way Into Research</a><div class="bl-meta">April 2026 · 8 min read</div></div>
 
 <div class="bl-item"><a class="bl-title" href="https://medium.com/@preranak1/dont-keep-thanking-me-all-the-time-it-s-all-you-f10d1d0b1350" target="_blank" rel="noopener">Don’t Keep Thanking Me All the Time….. It’s All You</a><div class="bl-meta">April 2026 · 4 min read</div></div>
