@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Peer Review"
-permalink: /peerreview/
+permalink: /peer-review/
 author_profile: true
 ---
 
