@@ -113,7 +113,7 @@ author_profile: true
   <div class="t-course"><div class="code">💡 CISC101</div><div class="name">Principles of Computing</div><div class="when">Fall 2025</div></div>
 </div>
 
-## 🌍 Teaching Fellowships & Training
+## Teaching Fellowships & Training
 
 <div class="t-card">
 <h3>Cultural Competence in Computing (3C) Fellows Program</h3>
@@ -132,7 +132,7 @@ author_profile: true
 </ul>
 </div>
 
-## 🌱 Mentoring
+## Mentoring
 
 <div class="t-card">
 <h3>Student Research Mentoring</h3>
