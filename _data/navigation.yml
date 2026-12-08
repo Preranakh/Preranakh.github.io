@@ -21,12 +21,11 @@ main:
   - title: "Honors and Awards"
     url: /honors/
     
-  - title: "Certificates"
-    url: /certificates/
-    
   - title: "Blogs and Articles"
     url: /blogs/
 
+  - title: "Certificates"
+    url: /certificates/
 
   # - title: "Guide"
   #   url: /markdown/
