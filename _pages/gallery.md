@@ -153,12 +153,12 @@ HOW TO ADD A PHOTO
   </div>
 
   <div class="gal-card">
-    <a href="/images/gallery/ghc2023.jpg" target="_blank"><img src="/images/gallery/ghc2023.jpg" alt="Grace Hopper Celebration" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
+    <a href="/images/gallery/networking.jpg" target="_blank"><img src="/images/gallery/networking.jpg" alt="Meetup with the Google team at Grace Hopper" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">Grace Hopper 2023</span>
-      <div class="gal-ttl">Grace Hopper Celebration</div>
-      <div class="gal-txt">With the University of Delaware delegation at the Grace Hopper Celebration.</div>
-      <div class="gal-where">📍 2023</div>
+      <div class="gal-ttl">Coffee with the Google team</div>
+      <div class="gal-txt">Meeting members of the Google team at a Grace Hopper Celebration meetup.</div>
+      <div class="gal-where">📍 Orlando, Florida · 2023</div>
     </div>
   </div>
 
