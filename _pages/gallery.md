@@ -217,10 +217,10 @@ HOW TO ADD A PHOTO
   <div class="gal-card">
     <a href="/images/gallery/conference-dinner.jpg" target="_blank"><img src="/images/gallery/conference-dinner.jpg" alt="Conference dinner" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
-      <span class="gal-tag">Community</span>
-      <div class="gal-ttl">Conference dinner</div>
-      <div class="gal-txt">Dinner with a wonderful group of researchers.</div>
-      <div class="gal-where">📍 [Event] · [Year]</div>
+        <span class="gal-tag">CSCW 2023</span>
+      <div class="gal-ttl">Emerging Scholars lunch</div>
+      <div class="gal-txt">Lunch with the CSCW Emerging Scholars program team at my first CSCW.</div>
+      <div class="gal-where">📍 Minneapolis, Minnesota · 2023</div>
     </div>
   </div>
 
