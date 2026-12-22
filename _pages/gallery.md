@@ -111,7 +111,7 @@ HOW TO ADD A PHOTO
     <div class="gal-cap">
       <span class="gal-tag">CSCW 2025</span>
       <div class="gal-ttl">Presenter badge, done!</div>
-      <div class="gal-txt">Celebrating with a labmate after presenting two first-author papers.</div>
+      <div class="gal-txt">Celebrating with undergraduate researcher after presenting two first-author papers.</div>
       <div class="gal-where">📍 Bergen, Norway · October 2025</div>
     </div>
   </div>
