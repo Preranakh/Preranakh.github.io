@@ -101,7 +101,7 @@ HOW TO ADD A PHOTO
     <div class="gal-cap">
       <span class="gal-tag">CSCW 2025</span>
       <div class="gal-ttl">Dinner in Norway</div>
-      <div class="gal-txt">Great food and even better conversations with colleagues after the conference.</div>
+      <div class="gal-txt">Great food and even better conversations with my advisor and labmates after the conference.</div>
       <div class="gal-where">📍 Bergen, Norway · October 2025</div>
     </div>
   </div>
