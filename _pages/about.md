@@ -61,7 +61,8 @@ I publish at **CHI, CSCW, IJHCI, ICWSM, ACL, NAACL, and HICSS**. I hold an M.S. 
 </div>
 
 <div class="pk-stats">
-  <div class="pk-stat"><div class="num">16</div><div class="lbl">Publications</div></div>
+  <div class="pk-stat"><div class="num">18</div><div class="lbl">Publications</div></div>
+  <div class="pk-stat"><div class="num">3</div><div class="lbl">First-author CHI papers</div></div>
   <!-- <div class="pk-stat"><div class="num">10</div><div class="lbl">IRB-approved studies</div></div>
   <div class="pk-stat"><div class="num">~2,300</div><div class="lbl">Study participants</div></div> -->
   <div class="pk-stat"><div class="num">21</div><div class="lbl">Students mentored</div></div>
@@ -89,6 +90,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 <div class="pk-card pk-news">
 <ul>
 <li><strong>Jan 2027</strong> · Presenting our paper on a hybrid LLM-classifier pipeline for coordinated manipulative media campaigns at <strong>HICSS-60</strong> in Hawaii</li>
+<li><strong>Dec 2026</strong> · 🎉 <strong>Two papers accepted at CHI 2027!</strong> <em>Engineering Advocacy</em> (first author), an LLM-assisted method for varying scientist portrayal in fact-preserving climate news, and <em>"A Good Story Is a Good Story, I Don't Care Who Wrote It"</em> (shared first author with my mentee), on audience perceptions of generative AI authorship in film writing</li>
 <li><strong>Dec 2026</strong> · On the academic job market! Happy to connect.</li>
 <li><strong>2026</strong> · Awarded the <strong>Doctoral Fellowship for Excellence</strong> at the University of Delaware (2026–27)</li>
 <li><strong>2026</strong> · Received the <strong>Open Data Impact Award</strong> from the University of Delaware Library, Museums and Press</li>
@@ -108,6 +110,22 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 ---
 
 ## Selected Publications
+
+<div class="pk-pub">
+<span class="venue">ACM CHI 2027</span><br>
+<span class="ptitle">Engineering Advocacy: An LLM-Assisted Method for Varying Scientist Portrayal and Communicated Certainty in Fact-Preserving Climate News</span><br>
+<strong>Prerana Khatiwada</strong>, Wei-en Tan, Benjamin E. Bagozzi, Matthew Louis Mauriello
+<div class="pdesc">Can an AI rewrite keep every fact the same and still change what readers believe? Using an LLM-assisted pipeline to generate fact-preserving climate news, we varied how a scientist was portrayed (neutral, engaged, or advocacy-oriented) in an experiment with a nationally representative U.S. sample (N=734). Advocacy-oriented portrayals increased perceived advocacy, persuasive intent, and article bias, and participants favored disclosure and human oversight of AI rewriting. We introduce <em>perceptual fidelity</em>, whether a rewrite preserves how a source is perceived, as a complement to factual fidelity.</div>
+<span class="pk-badge">Accepted</span>
+</div>
+
+<div class="pk-pub">
+<span class="venue">ACM CHI 2027</span><br>
+<span class="ptitle">"A Good Story Is a Good Story, I Don't Care Who Wrote It": Audience Perceptions of Generative AI Authorship in Film Writing</span><br>
+Shreeya Parekh*, <strong>Prerana Khatiwada</strong>*, Benjamin E. Bagozzi, Matthew Louis Mauriello <span style="font-size:0.85em; color:#555;">(*equal contribution)</span>
+<div class="pdesc">Does knowing AI was involved change how we value creative work? In a preregistered experiment (N=361) that grew out of a senior thesis I mentored, <em>perceived</em> AI involvement, more than stated authorship, lowered how audiences valued film scripts, while support for protecting creative labor remained high.</div>
+<span class="pk-badge">Accepted</span>
+</div>
 
 <div class="pk-pub">
 <span class="venue">ACM CHI 2026</span><br>
@@ -193,7 +211,7 @@ My work leverages my expertise in Machine Learning (ML), Natural Language Proces
 </div>
 
 <div class="pk-card">
-<strong>Mentored 21 student researchers</strong>, including a 2026 Barry Goldwater Scholar, five UD Summer Scholars, and a CHI 2026 co-author
+<strong>Mentored 21 student researchers</strong>, including a 2026 Barry Goldwater Scholar, a student recognized by the CRA Outstanding Undergraduate Researcher Award, five UD Summer Scholars, a CHI 2026 co-author, and a CHI 2027 shared first author now at MIT
 </div>
 
 👉 More on my [Teaching](/teaching/) page.
