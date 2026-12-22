@@ -93,10 +93,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google-gtag" # false (default), "google", "google-universal", "google-gtag", "custom"
+  provider               : "custom" # false (default), "google", "google-universal", "custom"
   google:
-    tracking_id          : "G-8FJ0XQWHRC"
-    anonymize_ip         : false
+    tracking_id          :
 
 
 # Site Author
