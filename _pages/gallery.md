@@ -210,7 +210,7 @@ HOW TO ADD A PHOTO
       <span class="gal-tag">CRA-WP</span>
       <div class="gal-ttl">My first CRA-WP event</div>
       <div class="gal-txt">Connecting with mentors and peers at the Computing Research Association Widening Participation event.</div>
-      <div class="gal-where">📍 New Orleans, Louisiana · [Year]</div>
+      <div class="gal-where">📍 New Orleans, Louisiana · 2022</div>
     </div>
   </div>
 
