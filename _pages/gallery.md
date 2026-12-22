@@ -176,7 +176,7 @@ HOW TO ADD A PHOTO
       <span class="gal-tag">DARWIN Symposium</span>
       <div class="gal-ttl">Community Communications</div>
       <div class="gal-txt">Showcasing our poster <em>Community Communications: A Pilot Study of Browsing Behaviors and News Consumption Habits to Inform Future Misinformation Interventions</em>.</div>
-      <div class="gal-where">📍 University of Delaware · [Year]</div>
+      <div class="gal-where">📍 University of Delaware · 2023</div>
     </div>
   </div>
 
