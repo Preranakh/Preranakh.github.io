@@ -178,13 +178,13 @@ HOW TO ADD A PHOTO
     </div>
   </div>
 
-  <div class="gal-card">
-    <a href="/images/gallery/poster-news-online.jpg" target="_blank"><img src="/images/gallery/poster-news-online.jpg" alt="Does Reading News Online Matter?" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
+   <div class="gal-card">
+    <a href="/images/gallery/poster-news-online.jpg" target="_blank"><img src="/images/gallery/poster-news-online.jpg" alt="Does Reading News Online Matter? poster at CRA-WP" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
-      <span class="gal-tag">Poster</span>
+      <span class="gal-tag">CRA-WP</span>
       <div class="gal-ttl">Does Reading News Online Matter?</div>
-      <div class="gal-txt">Sharing our mixed-methods pilot study with mentors and fellow researchers.</div>
-      <div class="gal-where">📍 [Event] · [Year]</div>
+      <div class="gal-txt">Presenting our mixed-methods pilot study at my second CRA-WP workshop, with mentors and fellow researchers.</div>
+      <div class="gal-where">📍 San Francisco, California · [Year]</div>
     </div>
   </div>
 
