@@ -184,7 +184,7 @@ HOW TO ADD A PHOTO
       <span class="gal-tag">CRA-WP</span>
       <div class="gal-ttl">Does Reading News Online Matter?</div>
       <div class="gal-txt">Presenting our mixed-methods pilot study at my second CRA-WP workshop, with mentors and fellow researchers.</div>
-      <div class="gal-where">📍 San Francisco, California · [Year]</div>
+      <div class="gal-where">📍 San Francisco, California · 2024</div>
     </div>
   </div>
 
