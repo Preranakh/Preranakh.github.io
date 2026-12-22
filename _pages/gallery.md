@@ -204,13 +204,13 @@ HOW TO ADD A PHOTO
 
 <div class="gal-grid">
 
-  <div class="gal-card">
+    <div class="gal-card">
     <a href="/images/gallery/cra-wp.jpg" target="_blank"><img src="/images/gallery/cra-wp.jpg" alt="My first CRA-WP event" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">CRA-WP</span>
       <div class="gal-ttl">My first CRA-WP event</div>
       <div class="gal-txt">Connecting with mentors and peers at the Computing Research Association Widening Participation event.</div>
-      <div class="gal-where">📍 [City] · [Year]</div>
+      <div class="gal-where">📍 New Orleans, Louisiana · [Year]</div>
     </div>
   </div>
 
