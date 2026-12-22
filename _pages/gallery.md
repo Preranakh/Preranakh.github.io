@@ -215,16 +215,6 @@ HOW TO ADD A PHOTO
   </div>
 
   <div class="gal-card">
-    <a href="/images/gallery/networking.jpg" target="_blank"><img src="/images/gallery/networking.jpg" alt="Coffee and conversations" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
-    <div class="gal-cap">
-      <span class="gal-tag">Networking</span>
-      <div class="gal-ttl">Coffee and conversations</div>
-      <div class="gal-txt">Meeting researchers and industry mentors at a conference meetup.</div>
-      <div class="gal-where">📍 [Event] · [Year]</div>
-    </div>
-  </div>
-
-  <div class="gal-card">
     <a href="/images/gallery/conference-dinner.jpg" target="_blank"><img src="/images/gallery/conference-dinner.jpg" alt="Conference dinner" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">Community</span>
