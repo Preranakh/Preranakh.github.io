@@ -37,14 +37,34 @@ author_profile: true
 Please find my full list of publications on **[Google Scholar](https://scholar.google.com/citations?user=0xwXPLwAAAAJ&hl=en)**.
 
 <div class="pub-stats">
-  <div class="pub-stat"><div class="num">16</div><div class="lbl">Publications</div></div>
+  <div class="pub-stat"><div class="num">18</div><div class="lbl">Publications</div></div>
+  <div class="pub-stat"><div class="num">3</div><div class="lbl">CHI papers (first author, incl. 1 shared)</div></div>
   <div class="pub-stat"><div class="num">2</div><div class="lbl">CSCW papers (first author)</div></div>
-  <div class="pub-stat"><div class="num">1</div><div class="lbl">CHI paper (first author)</div></div>
-  <div class="pub-stat"><div class="num">103</div><div class="lbl">Citations</div></div>
+  <div class="pub-stat"><div class="num">106</div><div class="lbl">Citations</div></div>
   <div class="pub-stat"><div class="num">7</div><div class="lbl">h-index</div></div>
 </div>
 
 ## ⭐ Selected First-Author Publications
+
+<div class="pub feat">
+  <div class="pub-img"><img src="/images/pubs/chi2027-engineering-advocacy.png" alt="Engineering Advocacy" onerror="this.parentElement.style.display='none'"></div>
+  <div class="pub-body">
+    <span class="pub-venue">ACM CHI 2027</span><span class="pub-tag">Full Paper · Accepted</span>
+    <div class="pub-title">Engineering Advocacy: An LLM-Assisted Method for Varying Scientist Portrayal and Communicated Certainty in Fact-Preserving Climate News</div>
+    <div class="pub-authors"><strong>Khatiwada, P.</strong>, Tan, W., Bagozzi, B. E., &amp; Mauriello, M. L.</div>
+    <div class="pub-desc">Can an AI rewrite keep every fact the same and still change what readers believe? Using an LLM-assisted pipeline to generate fact-preserving climate news, we varied how a scientist was portrayed (neutral, engaged, or advocacy-oriented) in an experiment with a nationally representative U.S. sample (N=734). Advocacy-oriented portrayals increased perceived advocacy, persuasive intent, and article bias, and participants favored disclosure and human oversight of AI rewriting. We introduce <em>perceptual fidelity</em>, whether a rewrite preserves how a source is perceived, as a complement to factual fidelity.</div>
+  </div>
+</div>
+
+<div class="pub feat">
+  <div class="pub-img"><img src="/images/pubs/chi2027-good-story.png" alt="Generative AI authorship in film writing" onerror="this.parentElement.style.display='none'"></div>
+  <div class="pub-body">
+    <span class="pub-venue">ACM CHI 2027</span><span class="pub-tag">Full Paper · Accepted</span><span class="pub-tag">Shared First Author</span>
+    <div class="pub-title">"A Good Story Is a Good Story, I Don't Care Who Wrote It": Audience Perceptions of Generative AI Authorship in Film Writing</div>
+    <div class="pub-authors">Parekh, S.*, <strong>Khatiwada, P.</strong>*, Bagozzi, B. E., &amp; Mauriello, M. L. <span style="font-size:0.9em; color:#555;">(*equal contribution)</span></div>
+    <div class="pub-desc">Does knowing AI was involved change how we value creative work? In a preregistered experiment (N=361) that grew out of an undergraduate senior thesis I mentored, <em>perceived</em> AI involvement, more than stated authorship, lowered how audiences valued film scripts, while support for protecting creative labor remained high.</div>
+  </div>
+</div>
 
 <div class="pub feat">
   <div class="pub-img"><img src="/images/pubs/chi2026-ai-rewrites.png" alt="When AI Rewrites the News" onerror="this.parentElement.style.display='none'"></div>
