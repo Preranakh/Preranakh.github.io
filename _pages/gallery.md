@@ -170,11 +170,13 @@ HOW TO ADD A PHOTO
 
   <div class="gal-card">
     <a href="/images/gallery/poster-community-comms.jpg" target="_blank"><img src="/images/gallery/poster-community-comms.jpg" alt="Community Communications" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
+      <div class="gal-card">
+    <a href="/images/gallery/poster-community-comms.jpg" target="_blank"><img src="/images/gallery/poster-community-comms.jpg" alt="Community Communications poster at the DARWIN Symposium" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
-      <span class="gal-tag">Poster</span>
+      <span class="gal-tag">DARWIN Symposium</span>
       <div class="gal-ttl">Community Communications</div>
-      <div class="gal-txt">Presenting our pilot study of browsing behaviors and news consumption habits.</div>
-      <div class="gal-where">📍 [Event] · [Year]</div>
+      <div class="gal-txt">Showcasing our poster <em>Community Communications: A Pilot Study of Browsing Behaviors and News Consumption Habits to Inform Future Misinformation Interventions</em>.</div>
+      <div class="gal-where">📍 University of Delaware · [Year]</div>
     </div>
   </div>
 
