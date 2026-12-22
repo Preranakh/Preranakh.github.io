@@ -24,6 +24,9 @@ main:
   - title: "Blogs and Articles"
     url: /blogs/
 
+  - title: "Gallery"
+    url: /gallery/
+
   - title: "Certificates"
     url: /certificates/
 
