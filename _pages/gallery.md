@@ -111,7 +111,7 @@ HOW TO ADD A PHOTO
     <div class="gal-cap">
       <span class="gal-tag">CSCW 2025</span>
       <div class="gal-ttl">Presenter badge, done!</div>
-      <div class="gal-txt">Celebrating with undergraduate researcher after presenting two first-author papers.</div>
+      <div class="gal-txt">Celebrating with an undergraduate researcher after presenting two first-author papers.</div>
       <div class="gal-where">📍 Bergen, Norway · October 2025</div>
     </div>
   </div>
@@ -153,6 +153,16 @@ HOW TO ADD A PHOTO
   </div>
 
   <div class="gal-card">
+    <a href="/images/gallery/ghc2023.jpg" target="_blank"><img src="/images/gallery/ghc2023.jpg" alt="Grace Hopper Celebration" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
+    <div class="gal-cap">
+      <span class="gal-tag">Grace Hopper 2023</span>
+      <div class="gal-ttl">Grace Hopper Celebration</div>
+      <div class="gal-txt">With the University of Delaware delegation at the Grace Hopper Celebration.</div>
+      <div class="gal-where">📍 Orlando, Florida · 2023</div>
+    </div>
+  </div>
+
+  <div class="gal-card">
     <a href="/images/gallery/networking.jpg" target="_blank"><img src="/images/gallery/networking.jpg" alt="Meetup with the Google team at Grace Hopper" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">Grace Hopper 2023</span>
@@ -169,8 +179,6 @@ HOW TO ADD A PHOTO
 <div class="gal-grid">
 
   <div class="gal-card">
-    <a href="/images/gallery/poster-community-comms.jpg" target="_blank"><img src="/images/gallery/poster-community-comms.jpg" alt="Community Communications" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
-      <div class="gal-card">
     <a href="/images/gallery/poster-community-comms.jpg" target="_blank"><img src="/images/gallery/poster-community-comms.jpg" alt="Community Communications poster at the DARWIN Symposium" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">DARWIN Symposium</span>
@@ -180,7 +188,7 @@ HOW TO ADD A PHOTO
     </div>
   </div>
 
-   <div class="gal-card">
+  <div class="gal-card">
     <a href="/images/gallery/poster-news-online.jpg" target="_blank"><img src="/images/gallery/poster-news-online.jpg" alt="Does Reading News Online Matter? poster at CRA-WP" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">CRA-WP</span>
@@ -206,7 +214,7 @@ HOW TO ADD A PHOTO
 
 <div class="gal-grid">
 
-    <div class="gal-card">
+  <div class="gal-card">
     <a href="/images/gallery/cra-wp.jpg" target="_blank"><img src="/images/gallery/cra-wp.jpg" alt="My first CRA-WP event" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
       <span class="gal-tag">CRA-WP</span>
@@ -219,7 +227,7 @@ HOW TO ADD A PHOTO
   <div class="gal-card">
     <a href="/images/gallery/conference-dinner.jpg" target="_blank"><img src="/images/gallery/conference-dinner.jpg" alt="Conference dinner" loading="lazy" onerror="this.outerHTML='<div class=&quot;gal-ph&quot;>Photo coming soon</div>'"></a>
     <div class="gal-cap">
-        <span class="gal-tag">CSCW 2023</span>
+      <span class="gal-tag">CSCW 2023</span>
       <div class="gal-ttl">Emerging Scholars lunch</div>
       <div class="gal-txt">Lunch with the CSCW Emerging Scholars program team at my first CSCW.</div>
       <div class="gal-where">📍 Minneapolis, Minnesota · 2023</div>
